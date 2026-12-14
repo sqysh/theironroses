@@ -1,8 +1,5 @@
-import prisma from "@/prisma/client";
+import { events } from "../../constants/site-data";
 
 export async function getEvents() {
-  const events = await prisma.event.findMany({
-    orderBy: { date: "asc" },
-  });
   return { data: events };
 }

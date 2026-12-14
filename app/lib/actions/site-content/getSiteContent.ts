@@ -1,12 +1,8 @@
-import prisma from "@/prisma/client";
+import { siteContent, siteIsLive } from "../../constants/site-data";
 
 export async function getSiteContent() {
-  const row = await prisma.siteContent.findUnique({
-    where: { slug: "home" },
-    select: { isLive: true, content: true },
-  });
   return {
-    content: (row?.content as Record<string, string>) ?? {},
-    isLive: row?.isLive ?? false,
+    content: siteContent,
+    isLive: siteIsLive,
   };
 }

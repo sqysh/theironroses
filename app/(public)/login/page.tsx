@@ -1,31 +1,16 @@
 "use client";
 
-import { signIn } from "next-auth/react";
 import { AnimatePresence, motion } from "framer-motion";
 import Link from "next/link";
 import { useState } from "react";
 
 export default function LoginPage() {
-  const [error, setError] = useState<string | null>(null);
+  const [showNotice, setShowNotice] = useState(false);
 
-  const handleGoogleSignIn = async (e: { preventDefault: () => void }) => {
+  // Backend is offline — login is disabled until it's restored.
+  const handleGoogleSignIn = (e: { preventDefault: () => void }) => {
     e.preventDefault();
-    setError(null);
-
-    try {
-      await signIn("google", {
-        redirect: true,
-        redirectTo: "/login",
-      });
-    } catch (err) {
-      const message =
-        err instanceof Error ? err.message : "An unexpected error occurred";
-      setError(
-        message.includes("popup")
-          ? "Please allow popups and try again."
-          : "Unable to connect with Google. Please try again.",
-      );
-    }
+    setShowNotice(true);
   };
 
   return (
@@ -184,26 +169,31 @@ export default function LoginPage() {
             <span>Continue with Google</span>
           </button>
           <AnimatePresence>
-            {error && (
+            {showNotice && (
               <motion.p
-                key="error"
+                key="notice"
                 initial={{ opacity: 0, y: -4 }}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0 }}
                 className="text-[9px] font-mono text-red-400 text-center mt-3 tracking-[0.08em]"
                 role="alert"
               >
-                ✗ {error}
+                ✗ Login is unavailable. Please contact{" "}
+                <a
+                  href="https://sqysh.io?cameFrom=iron_roses"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-text-dark"
+                >
+                  Sqysh
+                </a>
+                .
               </motion.p>
             )}
           </AnimatePresence>
 
-          <p className="text-center text-[9px] font-mono text-muted-dark tracking-[0.08em] mt-6 leading-relaxed">
-            New here? Sign in with Google and you'll be set up automatically.
-          </p>
-
           {/* Privacy + Terms */}
-          <div className="flex items-center justify-center gap-3 mt-4">
+          <div className="flex items-center justify-center gap-3 mt-6">
             <Link
               href="/privacy-policy"
               className="text-[9px] font-mono tracking-widest uppercase text-muted-dark/40 hover:text-muted-dark transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-dark rounded"
