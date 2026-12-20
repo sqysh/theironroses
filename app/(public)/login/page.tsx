@@ -180,7 +180,7 @@ export default function LoginPage() {
               >
                 ✗ Login is unavailable. Please contact{" "}
                 <a
-                  href="https://sqysh.io?cameFrom=iron_roses"
+                  href="https://www.sqysh.com?cameFrom=iron_roses"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="underline hover:text-text-dark"

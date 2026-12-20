@@ -90,7 +90,7 @@ const SqyshFooter = () => {
         <div className="max-w-6xl mx-auto">
           {/* Main Developer Credit */}
           <div className="text-center mb-6">
-            <a href="https://sqysh.io?cameFrom=iron_roses" target="_blank">
+            <a href="https://www.sqysh.com?cameFrom=iron_roses" target="_blank">
               <div className="inline-block relative">
                 <div
                   className="relative group cursor-pointer"

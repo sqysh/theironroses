@@ -159,11 +159,11 @@ export default function SqyshSplash() {
             <span aria-hidden="true">↵</span>
           </Link>
           <Link
-            href="https://sqysh.io"
+            href="https://www.sqysh.com"
             className="flex items-center justify-between border border-border-dark px-4 py-3 font-mono text-sm text-muted-dark transition-colors duration-150 hover:border-secondary-dark hover:text-secondary-dark"
           >
             <span>
-              <span className="mr-2">$</span>sqysh visit sqysh.io
+              <span className="mr-2">$</span>sqysh visit sqysh.com
             </span>
             <span aria-hidden>→</span>
           </Link>
