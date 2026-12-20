@@ -159,7 +159,7 @@ export default function SqyshSplash() {
             <span aria-hidden="true">↵</span>
           </Link>
           <Link
-            href="https://www.sqysh.com"
+            href="https://www.sqysh.com/?utm_source=theironroses&utm_medium=referral&utm_campaign=sqysh_page"
             className="flex items-center justify-between border border-border-dark px-4 py-3 font-mono text-sm text-muted-dark transition-colors duration-150 hover:border-secondary-dark hover:text-secondary-dark"
           >
             <span>

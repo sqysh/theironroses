@@ -1032,7 +1032,7 @@ function Footer() {
               </span>{" "}
               by{" "}
               <a
-                href="https://www.sqysh.com?lead_source=the_iron_roses"
+                href="https://www.sqysh.com/?utm_source=theironroses&utm_medium=referral&utm_campaign=home_page"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-black tracking-widest uppercase text-primary-dark/60 hover:text-primary-dark transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-dark rounded"
