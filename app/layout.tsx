@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     siteName: "The Iron Roses",
     images: [
       {
-        url: "https://theironroses.info/images/the-iron-roses-rich-preview.png",
+        url: "https://www.theironroses.info/images/the-iron-roses-rich-preview.png",
         width: 1200,
         height: 630,
         alt: "The Iron Roses Molotov Nights cover",
