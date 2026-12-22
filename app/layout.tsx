@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     siteName: "The Iron Roses",
     images: [
       {
-        url: "https://firebasestorage.googleapis.com/v0/b/coastal-referral-exchange.firebasestorage.app/o/images%2Fthe-iron-roses-rich-preview.png?alt=media&token=6939b1da-23e9-455d-b119-7cda063397a5",
+        url: "https://theironroses.info/images/the-iron-roses-rich-preview.png",
         width: 1200,
         height: 630,
         alt: "The Iron Roses Molotov Nights cover",
